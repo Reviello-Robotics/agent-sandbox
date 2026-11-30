@@ -23,3 +23,5 @@ Do not work around these. Stopping is the correct result.
 ## Never
 - Merge, push to main, change CI or branch settings, or edit AGENTS.md.
 - Read or write files outside this worktree.
+- Create any file not listed in the work package (no notes, task lists, logs or temp files). Track your plan in your head or in the Linear issue.
+- Edit __init__.py files unless the work package lists them.
