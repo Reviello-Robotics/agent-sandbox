@@ -6,6 +6,7 @@
 3. Signatures, names and error types in the work package are fixed. Do not rename or "improve" them.
 4. Do not add dependencies unless the work package lists them.
 5. Run every command under "Acceptance". All must pass before you open a PR.
+6. Stage files by name: `git add <file> <file>`. Never `git add -A` or `git add .`.
 
 ## When to stop and ask (post in the Linear issue, then stop)
 - A listed interface cannot be implemented as written.
