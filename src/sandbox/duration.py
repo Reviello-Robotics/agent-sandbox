@@ -15,7 +15,7 @@ def parse_duration(text: str) -> int:
     Raises DurationError for an empty string, unknown units, out-of-order or
     repeated units, missing numbers, or any other characters.
     """
-    match = re.match(r"^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$", text)
+    match = re.fullmatch(r"(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?", text)
     if match is None or all(value is None for value in match.groups()):
         raise DurationError("invalid duration")
 

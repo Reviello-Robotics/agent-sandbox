@@ -11,7 +11,7 @@ def test_valid(text, expected):
     assert parse_duration(text) == expected
 
 
-@pytest.mark.parametrize("text", ["", "h", "1x", "30m1h", "1h1h", "1 h", "-1s", "1.5h"])
+@pytest.mark.parametrize("text", ["", "h", "1x", "30m1h", "1h1h", "1 h", "-1s", "1.5h", "1h\n"])
 def test_invalid(text):
     with pytest.raises(DurationError):
         parse_duration(text)
