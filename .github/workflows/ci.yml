@@ -1,9 +1,7 @@
 name: ci
 on:
   push:
-    branches: ["cyrus/**"]
-  pull_request:
-    branches: [main]
+    branches-ignore: [main]
 permissions:
   contents: read
 jobs:
